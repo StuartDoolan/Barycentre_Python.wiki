@@ -1,7 +1,8 @@
 Welcome to the Barycentre_Python wiki!
 
 8/11/16
-Realised that yesterdays tests of effects of changing wl were performed on a small (ish) range of source locations, on changing to random points across full sky we get get 3 sweeps of the greedy function, will retest the larger wl size for this tonight
+Realised that yesterdays tests of effects of changing wl were performed on a small (ish) range of source locations, on changing to random points across full sky we get get 3 sweeps of the greedy function for usual wl will retest the larger wl size for this tonight.
+Tested that random points are actually linear combinations of the RB by running multiple points through np.linalg.lstsq which gives least squares solutions to RBx=normalisedemitdt, the errors in these results are tiny with residuals around 10^-26 or lower! 
 
 7/11/16
 
